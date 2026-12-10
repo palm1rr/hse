@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>обратная связь</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>обратная связь</h1>
+        <nav>
+            <a href="index.html">главная</a>
+            <a href="feedback.html" aria-current="page">обратная связь</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>написать мне</h2>
+            <p>если есть вопросы, пиши сюда</p>
+            <p><small>форма учебная, сообщения не отправляются, данные видны в адресной строке - вводи вымышленные данные</small></p>
+
+            <form action="feedback.html" method="get">
+                <fieldset>
+                    <legend>о тебе</legend>
+                    <p>
+                        <label for="name">имя:</label><br>
+                        <input type="text" id="name" name="name" required>
+                    </p>
+                    <p>
+                        <label for="email">электронная почта:</label><br>
+                        <input type="email" id="email" name="email" required>
+                    </p>
+                    <p>
+                        <label for="age">возраст:</label><br>
+                        <input type="number" id="age" name="age" min="1" max="120">
+                    </p>
+                    <p>
+                        <label for="phone">телефон:</label><br>
+                        <input type="tel" id="phone" name="phone" placeholder="+7">
+                    </p>
+                    <p>
+                        <label for="direction">направление обучения:</label><br>
+                        <input type="text" id="direction" name="direction" list="directions">
+                        <datalist id="directions">
+                            <option value="прикладная математика">
+                            <option value="информатика">
+                            <option value="экономика">
+                        </datalist>
+                    </p>
+                    <p>кто ты?</p>
+                    <label><input type="radio" name="role" value="student"> студент</label><br>
+                    <label><input type="radio" name="role" value="applicant"> абитуриент</label><br>
+                    <label><input type="radio" name="role" value="other"> другое</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>сообщение</legend>
+                    <p>
+                        <label for="topic">тема:</label><br>
+                        <select id="topic" name="topic">
+                            <option value="study">учёба</option>
+                            <option value="site">отзыв о сайте</option>
+                            <option value="other">другое</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="message">сообщение:</label><br>
+                        <textarea id="message" name="message" rows="5" cols="35" required></textarea>
+                    </p>
+                    <p>что тебе интересно?</p>
+                    <label><input type="checkbox" name="interest" value="study"> учёба</label><br>
+                    <label><input type="checkbox" name="interest" value="projects"> проекты</label><br>
+                    <label><input type="checkbox" name="interest" value="sport"> спорт</label>
+                    <p>
+                        <label for="date">дата заполнения:</label><br>
+                        <input type="date" id="date" name="date">
+                    </p>
+                </fieldset>
+
+                <p>
+                    <button type="submit">отправить</button>
+                    <button type="reset">очистить</button>
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p><small>егор, 4 курс, пм, 2026</small></p>
+    </footer>
+</body>
+</html>

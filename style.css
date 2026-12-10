@@ -1,0 +1,74 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    color: #222222;
+    margin: 0;
+}
+
+header, footer {
+    background-color: #254b80;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+}
+
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    background-color: white;
+    padding: 20px;
+}
+
+h2 {
+    color: #254b80;
+}
+
+figure {
+    margin: 20px 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+figcaption {
+    font-style: italic;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid #999999;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #e0e8f4;
+}
+
+fieldset {
+    margin-bottom: 15px;
+}
+
+input, select, textarea, button {
+    font: inherit;
+}
+
+textarea {
+    max-width: 95%;
+}
+
+button {
+    padding: 7px 12px;
+    cursor: pointer;
+}
